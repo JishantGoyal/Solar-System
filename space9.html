@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uranus</title>
+    <style>
+         header { 
+            top: 0; 
+            z-index: 10;
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background: linear-gradient(rgb(12, 40, 65),rgba(20, 15, 10, 0.72));
+            border:1.5px solid rgb(50, 180, 220);
+         }
+        .image {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin: 30px;
+            flex-wrap: wrap;
+        }
+
+        .image1 img, .image2 img, .image3 img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 2px solid rgb(50, 180, 220);
+        }
+         h1{
+            text-align: center;
+         }
+    body{
+        background-image: url("https://images.openai.com/static-rsc-4/Loa4uxq6dRlZAEVIjiVAUdo-fCgtnSp-bewwtwfzl35lQp-L8Av8Yyg0oQAHvq76kG_56jzyL4nVj3x3DS_wLtKSbiXvB6ovKiN0FBkUBoAM5x3_QNm_VLdqketmd4Y_O-8KhXdcKg3FC97dsP5EE8iBJmM4iGE3AWBhHPlIcF6k-aUjFgAs4LhohlPccoo6?purpose=fullsize");
+        background-size: cover;
+        color: rgb(186, 212, 235);
+    }
+    p{
+        font-size: 18px;
+    }
+    hr{
+        color: aliceblue;
+    }
+    .v{
+            background: linear-gradient(rgb(12, 40, 65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:1.5px solid rgb(50, 180, 220);
+        }
+    .r{
+            background: linear-gradient(rgb(12, 40, 65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .vr {
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .w{
+            background: linear-gradient(rgb(12, 40, 65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .s  {
+            background: linear-gradient(rgb(12, 40, 65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .ws {
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .q{
+            background: linear-gradient(rgb(12, 40, 65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .a{
+            background: linear-gradient(rgb(12, 40, 65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .qa{
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .b{
+            background: linear-gradient(rgb(12, 40, 65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            justify-content: space-around;
+            margin: 40px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .c{
+            background: linear-gradient(rgb(12, 40, 65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 40px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .v:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .r:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .w:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .s:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .q:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .a:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .b:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .c:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+    </style>
+</head>
+<body>
+    <header><h1>🩵Uranus – The Blue-Green Ice Giant</h1></header>
+    <div class="image">
+        <div class="image1"><img src="https://images.openai.com/static-rsc-4/OGsFUQyyAwqaVFb7ZVt998fNa7-8f9FeWssncZMWse0hkeBXKRCZq4h0CYq8cWPZ7xVOGjfivRiDcdYYW4o_2TPXKBAFhU8bJhVMu13KMZWKJ2n0ekAXUtpcyX3YkCkzRFiXrCr6nZ6fR0vBU_D3KvT434o05S_teWuVPkkEdWQdreoQpAGd1Vg8WzJDy1pJ?purpose=fullsize"></div>
+        <div class="image2"><img src="https://images.openai.com/static-rsc-4/OWZ-sCj_GrABMPNlAs8VDWk8_-4242e-WM5z65Ef_llSFQZcGgwuIJUAYgV0hN4qGIReNX5FfLkTmy9uBfaBV5PvNYxs23ruSdnplfmYjUEQo6U9xwb5u8e1xZ97isF5jJkz2QX_shfeSr-UP-aMcsPfP7u31VUwdhWiHhEM2q6ZrFGBL28o1kcBeMKsWf_B?purpose=fullsize"></div>
+        <div class="image3"><img src="https://images.openai.com/static-rsc-4/xqkE1FyMMrzzVAligiRm0bxhg-XCluZTJijSMcjqnybfqaPA8XV52kg9704twi9xOUm8cDojoTi8wwccToTJ3ZX7m4wMwkKREp_jeK0NOfm990dlAUcw8tY3_ZshAbvGwmS8ugDuU_QJhWHO8b4EVBADDdr2V9UzaUIswOc1wA_EPL0cXp53wQ35VLt378BQ?purpose=fullsize"></div>
+    </div>
+    <div class="vr">
+    <div class="v"><h3>1.🌌Introduction</h3>
+<p>Uranus is the seventh planet from the Sun and the third-largest planet in our Solar System by diameter. It is famous for its beautiful blue-green colour and unusual sideways rotation. Uranus is an ice giant planet and is very far away from the Sun. It was discovered by William Herschel in 1781. Its unique atmosphere and mysterious structure make it one of the most interesting planets to explore.</p></div>
+<div class="r"><h3>2.About Uranus</h3>
+<p>- ☀️ Position: Seventh planet from the Sun.
+- 📏 Diameter: Approximately 50,724 km.
+- 🌡️ Type: Ice giant planet.
+- 🌙 Moons: 28 known moons.
+- ⏳ One day: Approximately 17 hours and 14 minutes.
+- 🌍 One year: Approximately 84 Earth years.
+- 💨 Atmosphere: Mainly hydrogen, helium and methane.
+- 💙 Colour: Blue-green due to methane in its atmosphere.</p></div>
+</div>
+<div class="ws">
+<div class="w"><h3>3. Interesting Features of Uranus</h3>
+<p>- 🔄 Uranus rotates almost sideways compared to most other planets.
+- 💍 It has 13 known rings surrounding it.
+- 🧊 It is classified as an ice giant.
+- 🌪️ It experiences extremely powerful winds.
+- 🌌 Its blue-green colour comes from methane gas in its atmosphere.
+- ❄️ It has some of the coldest atmospheric temperatures in the Solar System.</p></div>
+
+<div class="s"><h3>4.🌡️ Temperature on Uranus</h3>
+<p>- ❄️ It receives very little sunlight because of its great distance from the Sun.
+- 🌡️ Its upper atmosphere can reach temperatures as low as approximately −224°C.
+- 🧊 Its atmosphere contains extremely cold gases.
+- 🔥 Unlike many planets, Uranus releases very little internal heat compared with the heat it receives from the Sun.
+</p></div>
+</div>
+<div class="qa">
+<div class="q"><h3>5.🌋 Surface of Uranus</h3>
+<p>Uranus does not have a solid surface like Earth. It is mainly composed of hydrogen, helium and methane in its outer atmosphere.
+- 💙 Its atmosphere gives it a beautiful blue-green appearance.
+- ☁️ It contains layers of clouds and atmospheric gases.
+- 🌪️ Strong winds and storms occur in its atmosphere.
+- 🚫 Humans cannot stand on its surface because it has no solid ground.</p></div>
+<div class="a"><h3>6.🚀 Exploration of Uranus</h3>
+<p>- 🛰️ Voyager 2: The first and only spacecraft to visit Uranus.
+- 📅 1986: Voyager 2 made a historic flyby of Uranus.
+- 💍 It provided important information about Uranus's rings.
+- 🌙 It discovered several previously unknown moons.
+- 📸 It captured valuable images of the planet and its atmosphere.
+- 🔭 Scientists continue studying Uranus using powerful telescopes.</p></div>
+</div>
+<div class="b"><h3>7. Conclusion</h3>
+<p>Uranus is one of the most mysterious and fascinating planets in our Solar System. Its beautiful blue-green colour, unusual sideways rotation, icy atmosphere and magnificent rings make it unique. Studying Uranus helps scientists understand more about ice giants and the formation of our Solar System.</p></div>
+
+<div class="c"><p><i>Project slogan: 🩵 URANUS 🩵
+"Uranus – A Frozen World of Endless Wonders!"
+
+❄️ Explore the Blue, Discover the Unknown! 🚀</i></p></div>
+</body>
+</html>

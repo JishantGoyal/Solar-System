@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earth</title>
+    <style>
+         header { 
+            top: 0; 
+            z-index: 10;
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background: linear-gradient(rgb(23, 35, 63),rgba(20, 15, 10, 0.72));
+            border:1.5px solid rgb(255,165,0);
+         }
+        .image {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin: 30px;
+            flex-wrap: wrap;
+        }
+
+        .image1 img, .image2 img, .image3 img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 2px solid orange;
+        }
+         h1{
+            text-align: center;
+         }
+    body{
+        background-image: url("https://media.istockphoto.com/id/2198703702/photo/nightly-earth-planet-space-banner-template-asia.jpg?s=612x612&w=0&k=20&c=STO0LtqcT78t_9XDZfe0kgAW3HPsftA4vhiWM45XxQ8=");
+        background-size: cover;
+        color: rgb(186, 212, 235);
+    }
+    p{
+        font-size: 18px;
+    }
+    hr{
+        color: aliceblue;
+    }
+    .v{
+            background: linear-gradient(rgb(23, 35, 63),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:1.5px solid rgb(255,165,0);
+        }
+    .r{
+            background: linear-gradient(rgb(23, 35, 63),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .vr {
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .w{
+            background: linear-gradient(rgb(23, 35, 63),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .s  {
+            background: linear-gradient(rgb(23, 35, 63),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .ws {
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .q{
+            background: linear-gradient(rgb(23, 35, 63),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .a{
+            background: linear-gradient(rgb(23, 35, 63),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .qa{
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .b{
+            background: linear-gradient(rgb(23, 35, 63),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            justify-content: space-around;
+            margin: 40px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .c{
+            background: linear-gradient(rgb(23, 35, 63),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 40px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .v:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .r:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .w:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .s:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .q:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .a:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .b:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .c:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+    </style>
+</head>
+<body>
+    <header><h1>Plannet Earth - Our Beautiful Home</h1></header>
+    <div class="image">
+        <div class="image1"><img src="https://images.openai.com/static-rsc-4/RZDGJLzHIddPAh2F6ebyDCHvZZ8xARuCx9zuIQKw0uazdgWHw1qzOyCHSsR3MTXSkY0cCSV9lHpSTHy2eGWe-ZGr001kq8q-pjot9Hx1Q3A0Spp55roIY8hgV2KJvkQBLdg4M0DNOpajSJmObkSA0NV_t9pgSFv5S2M7H_Sz3LZucJnccKC25S0GIm7BP2MM?purpose=fullsize"></div>
+        <div class="image2"><img src="https://images.openai.com/static-rsc-4/3YpcMdvyM71iw6pN0_E-2WxNn4nsKtzZ50D1_Q_Zifba0erP2ph5HcSEqLwQZuck7daLL4LsoKvYjq66SKa_-EMO6e54i5LodcjJusOx2HMe0_ReaZ2zRlOJj-8VRiMjdjsR8cEHbvhSYzAtQPPf6X8efEQ44L8qELOqATstxJLFqlhZx3PlF3C4ZsVtpUpm?purpose=fullsize"></div>
+        <div class="image3"><img src="https://images.openai.com/static-rsc-4/tcs0ElNVuHNxxBg8vmwHAywZhpQtWGif5z0vq--qk_Yb4SY0tO2SpI2oOhl02SyC2PTTXRRkfIuez9jXwZ4igKnWLhlui5VUgB6w_Ct22m4sqf2iEJG3QhYSjcJ-CmmSHSE8Pn0Gu10oM__SJevWfan6O8l4LxjiMjLLFJkLzm3PqB7Va4YT6K_I2W35ttF_?purpose=fullsize"></div>
+    </div>
+    <div class="vr">
+    <div class="v"><h3>1. Introduction</h3>
+<p>Earth is our home planet.
+
+It is the third planet from the Sun.
+
+Earth is one of the eight planets in our solar system.
+
+It is also known as the Blue Planet.
+
+It is the only known planet that supports life.</p></div>
+
+<div class="r"><h3>2. About Earth</h3>
+<p>Earth is our home planet.
+
+It is the third planet from the Sun.
+
+Earth is one of the eight planets in our solar system.
+
+It is blue plannet.
+
+It is the only known planet that supports life.</p></div>
+</div>
+<div class="ws">
+<div class="w"><h3>3. Interesting Features of Earth</h3>
+<p>
+ 💙 Earth is called the Blue Planet because of its large amount of water.
+
+🌊 About 71% of Earth's surface is covered with water.
+
+🌏 Earth has seven continents and five oceans.
+
+☀️ Earth rotates on its axis and revolves around the Sun.
+
+🏔️ It has mountains, valleys, rivers.
+
+🛡️ Its atmosphere protects life.</p></div>
+
+<div class="s"><h3>4.🌡️ Temperature on Earth</h3>
+<p>🌡️ Earth has a suitable temperature for living organisms.
+
+🌍 The average surface temperature of Earth is about 15°C.
+
+🔥 Some places are very hot.
+
+☀️ The Sun is the main source of heat and light on Earth.
+
+🌱 The atmosphere helps keep Earth's temperature suitable for life.</p></div>
+</div>
+<div class="qa">
+<div class="q"><h3>5.🌋 Surface of Earth</h3>
+<p>🌍 Earth's surface consists of land and water.
+
+🏞️ About 29% of Earth's surface is land.
+
+🌊 The remaining 71% is covered with water.
+
+🏔️ The land includes mountains, plains, plateaus and deserts.
+
+🐬 Oceans, seas, rivers and lakes make up the water bodies.</p></div>
+
+<div class="a"><h3>6.🚀 Exploration of Earth</h3>
+<p>🚀 Humans have explored many parts of Earth.
+
+🛰️ Scientists use satellites to study our planet.
+
+🔭 Explorers have discovered mountains, oceans and forests.
+
+🌐 Modern technology helps us understand Earth's climate and environment.</p></div>
+</div>
+<div class="b"><h3>7. Conclusion</h3>
+<p>💚 Earth is a beautiful and precious planet.
+
+🌱 It provides us with air, water, food and shelter.
+
+🌳 It is our responsibility to protect the environment.
+
+💧 We should plant more trees, save water and reduce pollution.
+
+🌍 Let us work together to make Earth a cleaner and greener planet.</p></div>
+
+<div class="c"><p><i>Project slogan: 🌍 SAVE EARTH, SAVE LIFE! 🌱
+💙 There is no Planet B!</i></p></div>
+</body>
+</html>

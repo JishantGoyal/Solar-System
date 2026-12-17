@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saturn</title>
+    <style>
+         header { 
+            top: 0; 
+            z-index: 10;
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border:1.5px solid rgb(255,165,0);
+         }
+        .image {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin: 30px;
+            flex-wrap: wrap;
+        }
+
+        .image1 img, .image2 img, .image3 img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 2px solid orange;
+        }
+         h1{
+            text-align: center;
+         }
+    body{
+        background-image: url("https://images.openai.com/static-rsc-4/FfU2kJLM0KQyZWEQj2XcwJKnFBWHiQAOLReg4VkmYvp03N-sQWeuCCjqqxzY8IKR5Bs2x-P3Rung5-dZdM-nBGF5vO43qQrWHDLWU3Vg1e5jLA7T5jHMXPLqjigWctJuqfYlXAobB3TylgyymX422P3PX1pc9KFE7ari8281FSiDtmyqIy3ByEMZWn6sv2-t?purpose=fullsize");
+        background-size: cover;
+        color: rgb(186, 212, 235);
+    }
+    p{
+        font-size: 18px;
+    }
+    hr{
+        color: aliceblue;
+    }
+    .v{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:1.5px solid rgb(255,165,0);
+        }
+    .r{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .vr {
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .w{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .s  {
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .ws {
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .q{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .a{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .qa{
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .b{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            justify-content: space-around;
+            margin: 40px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .c{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 40px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .v:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .r:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .w:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .s:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .q:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .a:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .b:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .c:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+    </style>
+</head>
+<body>
+    <header><h1>Saturn – The Ringed Planet</h1></header>
+    <div class="image">
+        <div class="image1"><img src="https://images.openai.com/static-rsc-4/KJnRf1FQ55kma-ZW5BlTp-_f6SLTTVJuejnvsH9Niteb_7dDYBUgTrqF1nnU1gKtIirNCR0i9KY9WIJYv48kBy2aWla5Aan1_QdcFTkUOh79-r8PwgJ6ZLoCfTjdmvVt7lahPZhRj2oUbakpFj0YzXfMlqLXJB_vyXbJw6B1M6AXWi9T7soXMbyI0NPoFP1N?purpose=fullsize"></div>
+        <div class="image2"><img src="https://images.openai.com/static-rsc-4/IXEIHk3Akp8jyr2EKLqEFIff8vzVtspmjlruhSL6MPdL73EotyxhO8Hf6nblr2RYQ9BftNJMNsTqVmd7YDD7-Shm0KNFMkdRfqAcieJbnszL-xN5qVy1Jfs4D1dLyncUPpLxSyUMWi33gGQQl0x3nxfLLYTrk8asxbNntagJxc5UYyFa_mHVEwKUXpr0kaXz?purpose=fullsize"></div>
+        <div class="image3"><img src="https://images.openai.com/static-rsc-4/NJsNCPgazGq8YvAyVR4Uf91hv_QkuffepxcWuhb_WYEJ77NOoNW4vecWfUmhW2uTCtpgb3WPhc2pR8-WzTPeG1GYZb5hXtR3WAkZY3Jj6ib7uctEwJejMU0f5IX1r46_hLiS148wl644dXEE9uVPz6P_Y5CyTpplShqJWJObJMPg0D275K3sjOnGLMJTafQT?purpose=fullsize"></div>
+    </div>
+    <div class="vr">
+    <div class="v"><h3>1.🌌Introduction</h3>
+<p>Saturn is the sixth planet from the Sun and the second-largest planet in our Solar System. It is famous for its beautiful and enormous ring system.It has largest moon known as Titan. It is located approximately 1.4 billion kilometres from the Sun.</p></div>
+
+<div class="r"><h3>2.About Saturn</h3>
+<p>☀️ Position: Sixth planet from the Sun.
+📏 Diameter: Approximately 120,536 km.
+🌙 Moons: More than 270 confirmed moons.
+⏳ One day: About 10.7 hours.
+🌍 One year: About 29.4 Earth years.
+💨 Type: Gas giant planet.</p></div>
+</div>
+<div class="ws">
+<div class="w"><h3>3. Interesting Features of Saturn</h3>
+<p>- 💍 Saturn has spectacular rings made of ice, rock and dust.
+- 🌙 Titan is its largest moon.
+- 🌪️ It has powerful winds and storms.
+- 🔷 A mysterious hexagon-shaped storm exists at its north pole.
+- 🪐 Saturn is so low in density that it would float in water (if a sufficiently large ocean existed!).</p></div>
+
+<div class="s"><h3>4.🌡️ Temperature on Saturn</h3>
+<p>Saturn is an extremely cold planet. Its average temperature near the cloud tops is approximately -178°C. It also produces more heat than it receives from the Sun. Average temperature: Saturn's upper cloud tops have a temperature of approximately −178°C.It is located far from the Sun.
+</p></div>
+</div>
+<div class="qa">
+<div class="q"><h3>5.🌋 Surface of Saturn</h3>
+<p>Saturn does not have a solid surface like Earth. It is mainly composed of hydrogen and helium gases. Its atmosphere gradually becomes denser and hotter towards the interior.Its is extremely cold.</p></div>
+<div class="a"><h3>6.🚀 Exploration of 💍Saturn</h3>
+<p>- 🚀 Pioneer 11 was the first spacecraft to fly past Saturn in 1979.
+🛰️ Voyager 1 and Voyager 2 explored Saturn in 1980 and 1981.
+🌌 Cassini spacecraft studied Saturn from 2004 to 2017.</p></div>
+</div>
+<div class="b"><h3>7. Conclusion</h3>
+<p>Saturn is one of the most fascinating planets in our Solar System. Its magnificent rings, numerous moons and mysterious storms make it a wonderful subject of space exploration.</p></div>
+
+<div class="c"><p><i>Project slogan: ✨ "Saturn – The Crown Jewel of Our Solar System!"</i></p></div>
+</body>
+</html>

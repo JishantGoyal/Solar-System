@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Solar System</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+    radial-gradient(circle at 15% 30%, #092b70 0%, transparent 23%),
+    radial-gradient(circle at 80% 70%, #101b4e 0%, transparent 25%),
+    #02030b;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Stars */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#8dbbff 1px, transparent 1px);
+    background-size: 65px 65px, 110px 110px;
+    background-position: 0 0, 30px 40px;
+    opacity: .65;
+    z-index: -1;
+}
+
+/* Main section */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px #399cff;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #b7d8ff;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 65px;
+}
+
+/* Planet row */
+.solar-system {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.planet-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 17px;
+    width: 95px;
+}
+
+.planet {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border: 1px dashed #a5b5d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 15px #326bff55;
+    transition: .4s;
+}
+
+.planet:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 30px #4da5ff;
+}
+
+.globe {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    box-shadow: inset -8px -5px 12px #0009,
+                0 0 12px #ffffff55;
+}
+
+/* Planet colours */
+.mercury {
+    background: linear-gradient(135deg,#b7b7a9,#56565a,#aaa);
+}
+.venus {
+    background: linear-gradient(135deg,#ffdb72,#c66b20,#864018);
+}
+.earth {
+    background: linear-gradient(135deg,#50d9ff,#1262d0,#147b48);
+}
+.mars {
+    background: linear-gradient(135deg,#ff9b55,#bd351a,#6e1b10);
+}
+.jupiter {
+    background: repeating-linear-gradient(
+        0deg,#d8a56c 0 5px,#f7dfad 5px 10px,
+        #a85c35 10px 14px
+    );
+}
+.saturn {
+    background: linear-gradient(135deg,#fff1c0,#c69a4b,#a77d43);
+}
+.uranus {
+    background: linear-gradient(135deg,#a9ffff,#38c4d7,#168aab);
+}
+.neptune {
+    background: linear-gradient(135deg,#5daaff,#1642c8,#071a7c);
+}
+
+/* Sun */
+.sun-box {
+    width: 115px;
+}
+
+.sun {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: radial-gradient(circle,#fff9b0,#ffcc00,#ff6a00);
+    box-shadow: 0 0 25px #ff9d00,
+                0 0 55px #ff5a00,
+                0 0 85px #ff3500;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 25px #ff9d00,0 0 55px #ff5a00; }
+    to { box-shadow: 0 0 40px #ffce00,0 0 90px #ff5100; }
+}
+
+/* Saturn rings */
+.saturn-globe {
+    position: relative;
+}
+
+.saturn-globe::after {
+    content: "";
+    position: absolute;
+    width: 72px;
+    height: 22px;
+    border: 5px solid #d9c28e;
+    border-radius: 50%;
+    transform: rotate(-25deg);
+    z-index: 2;
+}
+
+.planet-name {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.explore-btn {
+    margin-top: 65px;
+    padding: 15px 35px;
+    border: 1px solid #54aaff;
+    border-radius: 30px;
+    background: linear-gradient(90deg,#0755a9,#3721a3);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 20px #167aff77;
+    transition: .3s;
+}
+
+.explore-btn:hover {
+    background: #168cff;
+    box-shadow: 0 0 30px #168cff;
+    transform: translateY(-4px);
+}
+
+footer {
+    margin-top: 35px;
+    color: #8199c7;
+    font-size: 12px;
+}
+
+@media(max-width:600px) {
+    .solar-system {
+        gap: 25px 10px;
+    }
+
+    .planet-box {
+        width: 85px;
+    }
+
+    .subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>2D SOLAR SYSTEM</h1>
+
+    <pre class="subtitle">
+        ✦ EXPLORE OUR UNIVERSE ✦
+        Click the plannets given below and discover the plannets deeply.
+    </pre>
+
+    <div class="solar-system">
+
+        <div class="planet-box">
+            <a href="space3.html" class="planet">
+                <div class="globe mercury"></div>
+            </a>
+            <a  class="planet-name">MERCURY</a>
+        </div>
+
+        <div class="planet-box">
+            <a href="space4.html" class="planet">
+                <div class="globe venus"></div>
+            </a>
+            <p class="planet-name">VENUS</p>
+        </div>
+
+        <div class="planet-box">
+            <a href="space5.html" class="planet">
+                <div class="globe earth"></div>
+            </a>
+            <p class="planet-name">EARTH</p>
+        </div>
+
+        <div class="planet-box">
+            <a href="space6.html" class="planet">
+                <div class="globe mars"></div>
+            </a>
+            <p class="planet-name">MARS</p>
+        </div>
+
+        <div class="planet-box sun-box">
+            <div class="sun"></div>
+            <a href="space2.html" class="planet-name">SUN</a>
+        </div>
+
+        <div class="planet-box">
+            <a href="space7.html" class="planet">
+                <div class="globe jupiter"></div>
+            </a>
+            <p class="planet-name">JUPITER</p>
+        </div>
+
+        <div class="planet-box">
+            <a href="space8.html" class="planet">
+                <div class="globe saturn saturn-globe"></div>
+            </a>
+            <p class="planet-name">SATURN</p>
+        </div>
+
+        <div class="planet-box">
+            <a href="space9.html" class="planet">
+                <div class="globe uranus"></div>
+            </a>
+            <p class="planet-name">URANUS</p>
+        </div>
+
+        <div class="planet-box">
+            <a href="space10.html" class="planet">
+                <div class="globe neptune"></div>
+            </a>
+            <p class="planet-name">NEPTUNE</p>
+        </div>
+
+    </div>
+
+    <a href="space1.html" class="explore-btn">
+        🚀 Explore Solar System
+    </a>
+
+    <footer>
+        © 2026 | SOLAR SYSTEM PROJECT
+    </footer>
+
+</div>
+
+</body>
+</html>

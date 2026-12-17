@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Solar System Explorer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at center,
+        #102b68 0%,
+        #071536 55%,
+        #01030d 100%);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.stars {
+    position: fixed;
+    inset: 0;
+    width: 2px;
+    height: 2px;
+    background: transparent;
+    z-index: 0;
+    pointer-events: none;
+    box-shadow:
+        50px 100px white,
+        120px 250px white,
+        200px 80px white,
+        300px 400px white,
+        400px 150px white,
+        500px 300px white,
+        600px 100px white,
+        700px 450px white,
+        800px 200px white,
+        900px 350px white,
+        1000px 100px white,
+        1100px 400px white,
+        1200px 250px white,
+        1300px 150px white,
+        1400px 350px white,
+        150px 500px white,
+        350px 600px white,
+        550px 550px white,
+        750px 650px white,
+        950px 550px white,
+        1150px 600px white;
+    animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.3; }
+    to { opacity: 1; }
+}
+
+
+
+header {
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    padding: 18px 10px 5px;
+}
+
+header h1 {
+    font-size: clamp(20px, 4vw, 34px);
+    letter-spacing: 3px;
+    color: #8be9ff;
+    text-shadow: 0 0 15px #00aaff;
+}
+
+header p {
+    margin-top: 7px;
+    color: #c4dfff;
+    font-size: 13px;
+}
+
+
+.scene {
+    height: calc(100vh - 110px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.container {
+    position: relative;
+    width: min(78vmin, 680px);
+    aspect-ratio: 1;
+}
+
+
+.sun {
+    position: absolute;
+    width: 11%;
+    height: 11%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: orange;
+    box-shadow:
+        0 0 15px #ffae00,
+        0 0 35px #ff6900,
+        0 0 65px #ff4500;
+    z-index: 2;
+}
+
+.sun img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.planet {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: var(--orbit);
+    height: var(--orbit);
+    border: 1px solid rgba(173, 216, 255, 0.65);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: orbit var(--speed) linear infinite;
+}
+
+@keyframes orbit {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+
+.planet-marker {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: var(--planet-size);
+    height: var(--planet-size);
+    transform: translate(-50%, -50%);
+    animation: counterOrbit var(--speed) linear infinite;
+}
+
+@keyframes counterOrbit {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(-360deg); }
+}
+
+.planet-marker img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    box-shadow: 0 0 10px rgba(255,255,255,0.35);
+}
+
+
+.planet-name {
+    position: absolute;
+    top: 110%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: clamp(8px, 1.5vmin, 12px);
+    white-space: nowrap;
+    color: #ffffff;
+    text-shadow: 0 0 6px #00aaff;
+}
+
+
+.saturn .planet-marker::before {
+    content: "";
+    position: absolute;
+    width: 155%;
+    height: 55%;
+    border: 3px solid #d9bd91;
+    border-radius: 50%;
+    top: 22%;
+    left: -28%;
+    transform: rotate(-20deg);
+    z-index: -1;
+}
+
+
+.mercury {
+    --orbit: 18%;
+    --speed: 8s;
+    --planet-size: 13px;
+}
+
+.venus {
+    --orbit: 28%;
+    --speed: 12s;
+    --planet-size: 19px;
+}
+
+.earth {
+    --orbit: 38%;
+    --speed: 18s;
+    --planet-size: 22px;
+}
+
+.mars {
+    --orbit: 48%;
+    --speed: 25s;
+    --planet-size: 17px;
+}
+
+.jupiter {
+    --orbit: 60%;
+    --speed: 35s;
+    --planet-size: 42px;
+}
+
+.saturn {
+    --orbit: 72%;
+    --speed: 45s;
+    --planet-size: 37px;
+}
+
+.uranus {
+    --orbit: 84%;
+    --speed: 55s;
+    --planet-size: 29px;
+}
+
+.neptune {
+    --orbit: 96%;
+    --speed: 65s;
+    --planet-size: 28px;
+}
+
+
+.controls {
+    position: fixed;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+}
+
+button {
+    padding: 11px 25px;
+    border: 1px solid #50dfff;
+    border-radius: 25px;
+    background: #092c58;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #0077ff;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0879b9;
+    box-shadow: 0 0 25px #00c8ff;
+}
+
+
+.paused .planet,
+.paused .planet-marker {
+    animation-play-state: paused;
+}
+
+
+@media (max-width: 600px) {
+    .container {
+        width: 86vw;
+    }
+
+    .scene {
+        height: calc(100vh - 115px);
+    }
+
+    header h1 {
+        letter-spacing: 1px;
+    }
+
+    .jupiter {
+        --planet-size: 30px;
+    }
+
+    .saturn {
+        --planet-size: 28px;
+    }
+
+    button {
+        padding: 9px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<header>
+    <h1>🚀 SOLAR SYSTEM EXPLORER</h1>
+    <p>Discover the beauty of our cosmic neighbourhood</p>
+</header>
+
+<div class="scene">
+
+<div class="container" id="solarSystem">
+
+    
+    <div class="sun">
+        <img src="https://cdn.hswstatic.com/gif/gettyimages-1406174121.jpg"
+        alt="Sun">
+    </div>
+
+    
+    <div class="planet mercury">
+        <div class="planet-marker">
+            <img src="https://science.nasa.gov/wp-content/uploads/2023/09/spectra-mercury.jpg?w=1024"
+            alt="Mercury">
+            <span class="planet-name">Mercury</span>
+        </div>
+    </div>
+
+   
+    <div class="planet venus">
+        <div class="planet-marker">
+            <img src="https://www.rmg.co.uk/sites/default/files/styles/full_width_1440/public/venus-clouds.jpg.webp?itok=Dtz-7w2p"
+            alt="Venus">
+            <span class="planet-name">Venus</span>
+        </div>
+    </div>
+
+
+    <div class="planet earth">
+        <div class="planet-marker">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDB7DZY9dwbghyYwC6nhtQ8UQtQZpr1dlR05yptV2Gz5dK3CTTqRyWpb3f&s=10"
+            alt="Earth">
+            <span class="planet-name">Earth</span>
+        </div>
+    </div>
+
+    
+    <div class="planet mars">
+        <div class="planet-marker">
+            <img src="https://static.scientificamerican.com/sciam/cache/file/C454F5A6-536E-4C9F-AA6AF354BB85A85B_source.jpg?w=1200"
+            alt="Mars">
+            <span class="planet-name">Mars</span>
+        </div>
+    </div>
+
+   
+    <div class="planet jupiter">
+        <div class="planet-marker">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0UU0nuq8kYMh-UxoU0HCsEbrjMCkY_3083esWhnQDPw&s"
+            alt="Jupiter">
+            <span class="planet-name">Jupiter</span>
+        </div>
+    </div>
+
+
+    <div class="planet saturn">
+        <div class="planet-marker">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Saturn_%28planet%29_large.jpg"
+            alt="Saturn">
+            <span class="planet-name">Saturn</span>
+        </div>
+    </div>
+
+   
+    <div class="planet uranus">
+        <div class="planet-marker">
+            <img src="https://ychef.files.bbci.co.uk/1280x720/p0257vk5.jpg"
+            alt="Uranus">
+            <span class="planet-name">Uranus</span>
+        </div>
+    </div>
+
+    
+    <div class="planet neptune">
+        <div class="planet-marker">
+            <img src="https://science.nasa.gov/wp-content/uploads/2024/03/pia01492-neptune-full-disk-16x9-1.jpg"
+            alt="Neptune">
+            <span class="planet-name">Neptune</span>
+        </div>
+    </div>
+
+</div>
+</div>
+
+
+
+<div class="controls">
+    <button onclick="toggleAnimation()" id="pauseBtn">
+        ⏸ Pause Animation
+    </button>
+</div>
+
+<script>
+function toggleAnimation() {
+
+    const solarSystem = document.getElementById("solarSystem");
+    const button = document.getElementById("pauseBtn");
+
+    solarSystem.classList.toggle("paused");
+
+    if (solarSystem.classList.contains("paused")) {
+        button.innerHTML = "▶ Resume Animation";
+    } else {
+        button.innerHTML = "⏸ Pause Animation";
+    }
+}
+</script>
+
+</body>
+</html>

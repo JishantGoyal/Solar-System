@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars</title>
+    <style>
+         header { 
+            top: 0; 
+            z-index: 10;
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border:1.5px solid rgb(255,165,0);
+         }
+        .image {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin: 30px;
+            flex-wrap: wrap;
+        }
+
+        .image1 img, .image2 img, .image3 img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 2px solid orange;
+        }
+         h1{
+            text-align: center;
+         }
+    body{
+        background-image: url("https://images.openai.com/static-rsc-4/WRe0v_7rqiowRJDROhm1Mwn0E6P_juW_hDffsIZyc1Ps4PzSAKz6bbVO2vTFxaMedlIn0T8Y0_65E7tmd9yOAHFQXb85V6_ISOtkgGoU-7Sv8q9JRPToNRDAhlCTPvqeAon7I2NF0ocyuFae6bP7psWB2_2d4LDggGEh8Bq3JBOpdhb7kqmq6HGcbT-fcITj?purpose=inline");
+        background-size: cover;
+        color: rgb(186, 212, 235);
+    }
+    p{
+        font-size: 18px;
+    }
+    hr{
+        color: aliceblue;
+    }
+    .v{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:1.5px solid rgb(255,165,0);
+        }
+    .r{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .vr {
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .w{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .s  {
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .ws {
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .q{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .a{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .qa{
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .b{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            justify-content: space-around;
+            margin: 40px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .c{
+            background: linear-gradient(rgb(45,30,65),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 40px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(255,165,0);
+        }
+        .v:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .r:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .w:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .s:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .q:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .a:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .b:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .c:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+    </style>
+</head>
+<body>
+    <header><h1>🔴 PLANET MARS – THE RED PLANET</h1></header>
+    <div class="image">
+        <div class="image1"><img src="https://images.openai.com/static-rsc-4/K2z2d3JqYdxZL7W-yPsORnDir4nngAkvznSlu1XZ-BfFrFO4Ky-bHWLIriTV_RQi3iS0PxL92P8xZ_5DBEnGWFXRNoMbSLXUpshtzTw6PELvr1QCBud6G_gDBeji8Xx0-Te5I6NHR7n6bd_2rXPULfiheVsuHTzbUFg8YP5sprfRjuzRpxInrh8jplSzeyV-?purpose=fullsize"></div>
+        <div class="image2"><img src="https://images.openai.com/static-rsc-4/HOMB6T-qLZcY1gU9BZ57lBNvRWHnVrmwapWjxriTSpt82fq9qeJGdFACB0f0h9rMXihhWH0LS5sssODksYs3PeVthkfC2VkgmX6GVg_WdCoXrU0aYNTFfjHuy76Gf9kq3AR2U_ucSkZKVJfweZWDLKcUTlH7h5uJhChwZ7_SuaCSfA59V6jgI6bIl6VkQZ07?purpose=fullsize"></div>
+        <div class="image3"><img src="https://images.openai.com/static-rsc-4/95e6P-rrxDAMm2Fp7q0rm1lU5i-2cxfE5w-YQqHQWH5CAEtlE4pIU6k9YsCWn_tUClJes_XV8T0U8M7xSR_BCEHa4DuQeEJ68rfAjFljEIRuXidGzETGilBgO8IpmakiCccyEasaLBHpf2pnClVDJZLQd2kQ_5o1JRTkOcwxWajshc-mxOHIxWcowB1mXvr4?purpose=fullsize"></div>
+    </div>
+    <div class="vr">
+    <div class="v"><h3>1. Introduction</h3>
+<p>Mars is the fourth planet from the Sun.It is  one of the most fascinating planets in our solar system.It is called the Red Planet because its surface looks reddish.Mars is no place for the faint-hearted.It’s dry, rocky, and bitter cold</p></div>
+
+<div class="r"><h3>2. About Earth</h3>
+<p>It is smaller than Earth.It has two moons named Phobos and Deimos.It takes about 687 Earth days to complete one revolution around the Sun.It has a thin atmosphere made mostly of carbon dioxide.</p></div>
+</div>
+<div class="ws">
+<div class="w"><h3>3. Interesting Features of Mars</h3>
+<p>
+ 🌋 Mars has the largest volcano in our solar system, called Olympus Mons.
+
+🏞️ It has a huge canyon called Valles Marineris.
+
+🌙 It has two small moons.
+
+💧 Scientists have found evidence of ancient water on Mars.
+
+🌪️ Dust storms can cover large areas of the planet.</p></div>
+
+<div class="s"><h3>4.🌡️ Temperature on Mars</h3>
+<p>Mars is a very cold planet.
+
+Average temperature: About –65°C.
+
+Daytime temperature can reach around 20°C near the equator.
+
+Night-time temperature can fall below –70°C.☀️ Daytime temperature: It can reach about 20°C near the equator.
+
+</p></div>
+</div>
+<div class="qa">
+<div class="q"><h3>5.🌋 Surface of Mars</h3>
+<p>The surface of Mars is rocky, dusty and reddish.
+
+It has mountains, valleys, craters and volcanoes.
+
+It has polar ice caps made of water ice and frozen carbon dioxide.
+
+Red dust covers much of its surface.Mars has mountains and extinct volcanoes.
+
+Olympus Mons is the largest known volcano in our solar system.
+
+It is taller than Mount Everest.</p></div>
+
+<div class="a"><h3>6.🚀 Exploration of Mars</h3>
+<p>Scientists send robots and rovers to study Mars.
+
+NASA's Curiosity and Perseverance rovers explore its surface.
+
+The Ingenuity helicopter demonstrated powered flight on Mars.
+
+Scientists are studying whether life could have existed on Mars in the past.
+
+In the future, humans may travel to Mars.</p></div>
+</div>
+<div class="b"><h3>7. Conclusion</h3>
+<p>Mars is a wonderful and mysterious planet. It is full of interesting features and secrets. Scientists are continuously exploring Mars to learn more about its environment and the possibility of life.</p></div>
+
+<div class="c"><p><i>Project slogan: 🔴 MARS – THE RED PLANET! 🔴
+"Explore Mars, Discover the Future!" 🚀</i></p></div>
+</body>
+</html>

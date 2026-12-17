@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neptune</title>
+    <style>
+         header { 
+            top: 0; 
+            z-index: 10;
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background: linear-gradient(rgb(10, 30, 75),rgba(20, 15, 10, 0.72));
+            border:1.5px solid rgb(0, 190, 255);
+         }
+        .image {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin: 30px;
+            flex-wrap: wrap;
+        }
+
+        .image1 img, .image2 img, .image3 img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 2px solid rgb(50, 180, 220);
+        }
+         h1{
+            text-align: center;
+         }
+    body{
+        background-image: url("https://images.openai.com/static-rsc-4/xkP99eqK70Zs20RaAxe_e07tQO8t8JxUg8HVVtzYo716P9NDDw854qyAUvWr9DZWXkIZ8tBbjkelbtIaBZ_YnxNQoSR9-ybd18cdjh3793FUdiO9nCYQ8d_6JKL_wq9pvKMHRpz-X_to1SxpihaJrVUezbvitrULHyYfpzhdbchZL4nXnm3KAmdFn8mbZXG6?purpose=fullsize");
+        background-size: cover;
+        color: rgb(186, 212, 235);
+    }
+    p{
+        font-size: 18px;
+    }
+    hr{
+        color: aliceblue;
+    }
+    .v{
+            background: linear-gradient(rgb(10, 30, 75),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:1.5px solid rgb(50, 180, 220);
+        }
+    .r{
+            background: linear-gradient(rgb(10, 30, 75),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .vr {
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .w{
+            background: linear-gradient(rgb(10, 30, 75),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .s  {
+            background: linear-gradient(rgb(10, 30, 75),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .ws {
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .q{
+            background: linear-gradient(rgb(10, 30, 75),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .a{
+            background: linear-gradient(rgb(10, 30, 75),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .qa{
+            display: flex;
+            gap:75px;
+            justify-content: space-around;
+            margin: 40px;
+        }
+        .b{
+            background: linear-gradient(rgb(10, 30, 75),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            justify-content: space-around;
+            margin: 40px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .c{
+            background: linear-gradient(rgb(10, 30, 75),rgba(20, 15, 10, 0.72));
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 40px;
+            padding: 10px;
+            transition: 0.3s ease;
+            border:2px solid rgb(50, 180, 220);
+        }
+        .v:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .r:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .w:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .s:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .q:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .a:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .b:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+        .c:hover { 
+            transform: translateY(-5px) translateX(-5px);  
+        }
+    </style>
+</head>
+<body>
+    <header><h1>🩵Neptune – The Blue Giant</h1></header>
+    <div class="image">
+        <div class="image1"><img src="https://images.openai.com/static-rsc-4/76h7cumchTFzq5YixK_awjUCZ2D_mQYCXatBXIgdg6WjY-MJTFJeA1koW4FqXlz3SwKxp-71HopJSMLQ6UodyWkFhBWF25_iD6t1jjgAkSNTz3ZTQA8HZvEq2E1LhPGnSVnjR52Bhyxfszddtup4uGsUj597B-WpyF9FMU5Ge4Rfmzdlfq7dWPCMB9Kl6Fr0?purpose=fullsize"></div>
+        <div class="image2"><img src="https://images.openai.com/static-rsc-4/T2ts6ZaGZvFAkdONQqL0FgNIi8XTvlnFgNuM3aQHIp6081tOKd4f7MRvP-aGF0So2I5cqJvRos5lIPgDFd51RkdoAlgJ96OA6QX_pNjpQlSUZFFwrs4m5LqeL8D6vpDeFipm0vJDD-SyZH1t5FMr5EaCezivOOfrYUWieMdRt0GZ93Z5eI-TDdI3lP9xd9ga?purpose=fullsize"></div>
+        <div class="image3"><img src="https://images.openai.com/static-rsc-4/V8QRxqDWR6p268Ik2tDXtB3G494kWWmCxmnDOmi1WnL2syJsGmstTXcDyUQHZ8bT9jIZZom0VSdSNB7ZD0HxegdrZhQKuARaloxw6ptCDOAJIfss0CvTPWIqQ7dN-4m30RzDylqt0mX8EHMl0cd1OLDQf-EMFO8y626xfRQ1DaSNlxqutuKUF3XqTSVBsWc8?purpose=fullsize"></div>
+    </div>
+    <div class="vr">
+    <div class="v"><h3>1.🌌Introduction</h3>
+<p>Neptune is the eighth and farthest known planet from the Sun in our Solar System. It is famous for its beautiful deep-blue appearance, extremely powerful winds . Neptune is an ice giant planet located billions of kilometres away from the Sun. It was discovered in 1846 by astronomers Johann Galle and Heinrich d'Arrest, based on mathematical predictions by Urbain Le Verrier. </p></div>
+<div class="r"><h3>2.About Neptune</h3>
+<p>- ☀️ Position: Eighth planet from the Sun.
+- 📏 Diameter: Approximately 49,244 km.
+- 🌡️ Type: Ice giant planet.
+- 🌙 Moons: 16 known moons.
+- ⏳ One day: Approximately 16 hours.
+- 🌍 One year: Approximately 165 Earth years.
+- 💨 Atmosphere: Mainly hydrogen, helium and methane.
+- 🔵 Colour: Deep blue, caused partly by methane and other atmospheric factors.</p></div>
+</div>
+<div class="ws">
+<div class="w"><h3>3. Interesting Features of Neptune</h3>
+<p>- 🌪️ Neptune has some of the fastest winds in the Solar System.
+- 🔵 Its beautiful deep-blue appearance makes it unique.
+- 💍 It has five main rings and several faint ring arcs.
+- 🌙 Triton is its largest moon.
+- ❄️ It is extremely far from the Sun.
+- 🌊 Neptune has mysterious dark storms in its atmosphere.
+- 🔄 It rotates once in approximately 16 hours.</p></div>
+
+<div class="s"><h3>4.🌡️ Temperature on Neptune</h3>
+<p>Neptune is an extremely cold planet because it is very far away from the Sun. 
+ ❄️ It receives very little sunlight.
+ 🌡️ Its upper atmosphere is extremely cold.
+ 🔥 Neptune produces more internal heat than it receives from the Sun.
+ 🌪️ Strong winds and storms occur despite its freezing temperatures.
+ 🌌 Its deep interior is much hotter than its outer atmosphere.
+</p></div>
+</div>
+<div class="qa">
+<div class="q"><h3>5.🌋 Surface of Neptune</h3>
+<p>- 💙 Its atmosphere gives it a beautiful blue appearance.
+- ☁️ It contains layers of clouds and gases.
+- 🌪️ Powerful winds move through its atmosphere.
+- 🧊 It has extremely cold cloud tops.
+- 🔥 Its interior becomes hotter and denser with increasing depth.
+- 🚫 Humans cannot stand on Neptune because it has no solid ground.</p></div>
+<div class="a"><h3>6.🚀 Exploration of Neptune</h3>
+<p>- 🛰️ Voyager 2: The first and only spacecraft to visit Neptune.
+- 📅 1989: Voyager 2 made a historic flyby of Neptune.
+- 🔵 It captured detailed images of the planet.
+- 🌪️ It discovered the famous Great Dark Spot.
+- 🌙 It studied Neptune's moons, including Triton.
+- 💍 It provided important information about Neptune's rings.</p></div>
+</div>
+<div class="b"><h3>7. Conclusion</h3>
+<p>Neptune is one of the most mysterious and beautiful planets in our Solar System. Its deep-blue colour, powerful winds, icy atmosphere and fascinating moons make it unique. Although it is extremely far from Earth, studying Neptune helps scientists understand the formation and evolution of our Solar System.</p></div>
+
+<div class="c"><p><i>Project slogan: 💙 NEPTUNE 💙
+"Neptune – The Blue Mystery of the Universe!"
+
+🌌 Explore the Blue, Discover the Unknown! 🚀</i></p></div>
+</body>
+</html>
